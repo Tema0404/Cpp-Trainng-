@@ -1,0 +1,26 @@
+services:
+  users:
+    build: ./ServiceUsers
+    ports:
+      - "8071:8071"
+    volumes:
+      - users-data:/data
+
+  theory:
+    build: ./ServiceTheory
+    ports:
+      - "8072:8072"
+    volumes:
+      - theory-data:/data
+
+  tests:
+    build: ./ServiceTests
+    ports:
+      - "8073:8073"
+    volumes:
+      - tests-data:/data
+
+volumes:
+  users-data:
+  theory-data:
+  tests-data:

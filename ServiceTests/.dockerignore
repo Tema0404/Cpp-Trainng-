@@ -1,0 +1,22 @@
+# Каталоги сборки
+build
+build-*
+cmake-build-*
+
+# Артефакты CMake внутри исходников
+CMakeCache.txt
+CMakeFiles
+cmake_install.cmake
+
+# Файлы IDE
+*.user
+CMakeLists.txt.user*
+.qtcreator
+.vscode
+.idea
+*.autosave
+
+# Временные файлы SQLite
+*.db-journal
+*.db-wal
+*.db-shm
